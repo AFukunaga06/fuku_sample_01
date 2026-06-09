@@ -1,0 +1,7 @@
+# 秘密情報を含む実設定ファイルは公開しない
+config.php
+
+# OS / エディタ
+.DS_Store
+*.swp
+Thumbs.db
